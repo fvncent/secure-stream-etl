@@ -1,0 +1,10 @@
+{
+  "name": "secure-stream-etl",
+  "version": "1.0.0",
+  "description": "Privacy-First ETL Pipeline for Network Security Logs",
+  "dependencies": {
+    "boto3": "^1.26.0",
+    "pandas": "^1.5.0",
+    "pyspark": "^3.3.0"
+  }
+}
